@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Jester Profile</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+<img src="assets/jesterlogo.png">
+
+<div>
+<button onclick="location.href='feed.html'">Feed</button>
+<button onclick="location.href='upload.html'">Upload</button>
+<button onclick="location.href='explore.html'">Explore</button>
+<button onclick="location.href='notifications.html'">Notifications</button>
+</div>
+</div>
+
+<div class="container">
+
+<div id="profileInfo"></div>
+
+<h3>Edit Profile</h3>
+<textarea id="bio" placeholder="Your bio"></textarea>
+<br>
+<button onclick="saveProfile()">Save Profile</button>
+
+<h2>Posts</h2>
+<div id="userPosts"></div>
+
+</div>
+
+<script type="module" src="js/profile.js"></script>
+
+</body>
+</html>
